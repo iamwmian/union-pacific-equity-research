@@ -2,7 +2,7 @@
 
 Citations in brackets are listed in `sources.md`. Dollars are millions except per-share figures. The history is 2023, 2024, and 2025. The forecast is 2026, 2027, and 2028. It is Union Pacific on its own. It does not include Norfolk Southern.
 
-The income statement and the cash-flow history are [7]. The balance sheet is [15]. The quarterly statements used to place 2026 so far are [14]. The 2026–2028 means for revenue, EBITDA, operating income, net income, and earnings per share are on the key-statistics pages of [4] and are the same means recorded in [12]. Depreciation, capital spending, interest, the tax rate, the dividend, the share count, and net debt are [12]. The 2026 interest expense, tax rate, and dividend in [12] match `Consensus.csv` in [15]. Principal due by year is [11], checked against the Form 10-K in [1].
+The income statement and the cash-flow history are [7]. The balance sheet is [15]. The quarterly statements used to place 2026 so far, and the cash and debt at 30 September 2026, are [14]. Every 2026–2028 consensus mean in this section is [12]. Principal due by year is [11], checked against the Form 10-K in [1].
 
 ## Assumptions
 
@@ -12,7 +12,7 @@ A1. The base case is standalone Union Pacific. Consensus net debt falls from $26
 
 A2. There is no consensus for the change in net working capital [12]. Operating net working capital, defined below, is held at the 2025 level of −$185 million. The change is zero in each forecast year. Over 2021–2025 the cash-flow change in net working capital was −275, +125, +327, −247, and +313. The average is about +$49 million. Zero is inside that range. It is not a trend.
 
-A3. Cash and short-term investments are held at the 30 September 2026 level of $3,086 million [6]. Total debt in the forecast equals consensus net debt plus that cash balance.
+A3. Cash and short-term investments are held at the 30 September 2026 level of $3,086 million [14]. Total debt in the forecast equals consensus net debt plus that cash balance.
 
 A4. Net property, plant, and equipment starts at the 2025 balance of $59,936 million [15]. Each year it increases by the consensus capital-spending mean and decreases by the consensus depreciation mean. Asset sales are not forecast.
 
@@ -22,15 +22,21 @@ A6. Equity starts at the 2025 balance of $18,467 million [15]. It increases by c
 
 A7. The forecast income statement prints each consensus mean on its own line. Different lines were submitted by different numbers of analysts, so operating income minus interest minus tax does not equal the net-income mean. The gap is shown. It is not plugged.
 
-A8. Fiscal 2028 rests on fewer estimates than 2026 or 2027. Capital spending in 2028 is 8 estimates. Depreciation is 9. Interest is 5. The means are used, and the thin coverage is stated where it matters [12].
+A8. Fiscal 2028 rests on fewer estimates than 2026 or 2027. For 2028, capital spending is 8 estimates of 9 submitted, depreciation is 9 of 10, and interest is 5 of 7 [12]. The means are used.
 
 ## Where 2026 stands
 
-Nine months of 2026 are already reported [14]. Revenue for the first three quarters was $6,217 million, $6,864 million, and $7,197 million, or $20,278 million. Consensus revenue for the full year is $27,396 million, so the implied fourth quarter is $7,118 million, close to the third quarter. Net income for the nine months was $1,701 million, $1,993 million, and $2,076 million, or $5,770 million. Consensus net income of $7,812 million implies a fourth quarter of about $2,042 million, against $2,076 million in the third quarter. The full-year means sit on a year that is already three-quarters done.
+Nine months of 2026 are already reported [14]. Revenue for the first three quarters was $6,217 million, $6,864 million, and $7,197 million, or $20,278 million. Consensus revenue for the full year is $27,396 million [12], so the implied fourth quarter is $7,118 million, next to a third quarter of $7,197 million.
+
+Reported net income was $1,701 million, $1,993 million, and $2,076 million, or $5,770 million [14]. Those are the net-income lines on the quarterly income statement, and the consensus file marks the same amounts as GAAP actuals [12]. On diluted shares they are $2.87, $3.36, and $3.49. The 22 October 2026 release reported third-quarter diluted earnings per share of $3.49 [3].
+
+The same consensus file has a normalized actual for those quarters: $1,737 million, $2,028 million, and $2,098 million, or $5,863 million [12]. Each amount is reported net income plus that quarter’s merger charge, with the charge added back before tax. The charges on the income statement are $36 million, $35 million, and $22 million [14].
+
+The $7,812 million full-year mean in the forecast is the normalized mean [12]. Against normalized results already reported, the implied fourth quarter is about $1,949 million, next to a normalized third quarter of $2,098 million. The GAAP full-year mean is $7,757 million [12]. Against reported results, nine months of $5,770 million leave about $1,987 million for the fourth quarter, next to the reported third quarter of $2,076 million.
 
 ## Income statement
 
-History is the Capital IQ income statement [7]. Operating income on that statement equals EBIT. EBITDA on that statement equals operating income plus depreciation. Forecast lines marked “consensus” are [4] and [12].
+History is the Capital IQ income statement [7]. Operating income on that statement equals EBIT. EBITDA on that statement equals operating income plus depreciation. Forecast lines are the consensus means in [12].
 
 | | 2023 | 2024 | 2025 | 2026E | 2027E | 2028E |
 |---|---:|---:|---:|---:|---:|---:|
@@ -48,7 +54,7 @@ The 2026–2028 net-income and per-share lines are normalized consensus means. T
 
 Consensus EBITDA is not the sum of consensus operating income and consensus depreciation. The sums are $13,580 million, $14,683 million, and $15,672 million. The consensus EBITDA means are $103 million, $76 million, and $67 million higher. Both sets are printed. Neither is forced to equal the other (A7).
 
-A check that is also not forced: operating income minus interest, taxed at the consensus rate of 23.11%, 23.54%, and 23.50%, produces net income of about $7,508 million, $8,265 million, and $8,955 million. The consensus net-income means are $7,812 million, $8,531 million, and $9,234 million. The difference is left in view. Earnings per share follow the net-income mean, not this check. Dividing $7,812 million by 594.0 million shares is $13.15, against the consensus $13.17. The pennies are rounding across analyst sets.
+A check that is also not forced: operating income minus interest, taxed at the consensus rate of 23.11%, 23.54%, and 23.50%, produces net income of about $7,508 million, $8,261 million, and $8,955 million. The consensus net-income means are $7,812 million, $8,531 million, and $9,234 million. The difference is left in view. Earnings per share follow the net-income mean, not this check. Dividing $7,812 million by 594.0 million shares is $13.15, against the consensus $13.17. The pennies are rounding across analyst sets.
 
 Revenue growth on these means is 11.8% in 2026, 5.7% in 2027, and 4.3% in 2028. The EBITDA margin on the consensus pair is 49.9%, 50.9%, and 52.1%.
 
@@ -81,7 +87,7 @@ Equity roll, using A6:
 | Dividends | (3,327) | (3,386) | (3,565) |
 | Ending equity | 22,952 | 28,097 | 33,766 |
 
-Dividends are $5.60, $5.70, and $6.04 per share [12] times 594.0 million, 594.0 million, and 590.3 million average diluted shares.
+Dividends are $5.60, $5.70, and $6.04 per share [12] times the consensus share counts of 594.04 million, 593.95 million, and 590.27 million. Those products are $3,327 million, $3,386 million, and $3,565 million. The income statement rounds the same share counts to 594.0 million, 594.0 million, and 590.3 million.
 
 The balancing item is the cumulative difference between two net-debt paths, starting from 2025 net debt of $31,306 million. One path is the consensus. The other reduces that starting net debt by net income plus depreciation, minus capital spending, minus dividends, with no change in working capital.
 
@@ -123,7 +129,7 @@ Under A2 the forecast holds operating net working capital at −$185 million. Th
 
 ## Debt
 
-Historical debt and cash are [15]. The 30 September 2026 point is [6]. Consensus year-end net debt is [12]. Principal due is the contractual schedule at 31 December 2025 [1] [11]. Finance leases are excluded from that schedule. The 2026 column is the full year from that date. Part of it had been paid by 30 September 2026. The quarterly reports after the 10-K mix principal and interest, so this remains the latest principal-only schedule.
+Historical debt and cash are [15]. The 30 September 2026 point is [14]. Consensus year-end net debt is [12]. Principal due is the contractual schedule at 31 December 2025 [1] [11]. Finance leases are excluded from that schedule. The 2026 column is the full year from that date. Part of it had been paid by 30 September 2026. The quarterly reports after the 10-K mix principal and interest, so this remains the latest principal-only schedule.
 
 | | 2023 | 2024 | 2025 | 30 Sep 2026 |
 |---|---:|---:|---:|---:|
@@ -157,17 +163,17 @@ Interest plus the contractual principal is $2,777 million in 2026, $2,521 millio
 
 [1] Union Pacific Corporation, Form 10-K for the year ended 31 December 2025, filed 6 February 2026.
 
-[4] S&P Capital IQ, Union Pacific Corporation company report, key statistics.
+[2] Union Pacific Corporation, Form 10-Q for the quarter ended 30 September 2026.
 
-[6] S&P Capital IQ, Union Pacific Corporation public information book, 3 December 2026.
+[3] Union Pacific Corporation, earnings release, 22 October 2026.
 
 [7] S&P Capital IQ, Union Pacific annual income statement and cash flow.
 
 [11] S&P Capital IQ, table extract from the Form 10-K in [1], including the debt-maturity table.
 
-[12] S&P Capital IQ Estimates, standalone means for 2026–2028, recorded in the annual footnotes. Fiscal 2026 interest, tax, and the dividend match the downloaded consensus file.
+[12] S&P Capital IQ Estimates, Union Pacific consensus means for fiscal 2026 through 2028, in `Consensus.csv`.
 
-[14] S&P Capital IQ, Union Pacific quarterly income statement.
+[14] S&P Capital IQ, Union Pacific quarterly income statement and balance sheet.
 
 [15] S&P Capital IQ, Union Pacific annual balance sheet.
 

@@ -28,17 +28,17 @@ Licensed Capital IQ files stay in `UNP/` and `NSC/` and are not part of the publ
 
 [11] S&P Capital IQ, table extract from the Form 10-K in [1]. Commodity revenue, carloads, operating expenses, operating statistics, track, locomotives, officers, and the debt-maturity table. The extract is machine-read. Figures used in the report were checked against [1]. Local folder: `UNP/Union Pacific Corporation_UNP(NYSE)_10-K Tables/`.
 
-[12] S&P Capital IQ Estimates, standalone Union Pacific means for 2026, 2027, and 2028, recorded in `UNP/Union Pacific Corporation_UNP(NYSE)_Annual/FOOTNOTES.md` from the estimates screens dated in October and December 2026. Fiscal 2026 interest expense, the tax rate, and the dividend were checked against `Consensus.csv`. Fiscal 2027 and 2028 are not in that downloaded file. Revenue, EBITDA, EBIT, net income, and earnings per share for those years also appear on the key-statistics pages of [4].
+[12] S&P Capital IQ Estimates, Union Pacific consensus means for fiscal 2026, 2027, and 2028, downloaded 4 December 2026. Local file: `UNP/Union Pacific Corporation_UNP(NYSE)_Annual/Consensus.csv`. This is the source for forecast revenue, EBITDA, operating income, depreciation, interest expense, the tax rate, normalized net income, normalized earnings per share, average diluted shares, the dividend, capital spending, and net debt. The file has no line for the change in net working capital. Operating income in this file is $11,020.69 million, $12,033.63 million, and $12,935.01 million.
 
 ## On file for later sections
 
 These documents are in the project. Section 1 does not cite every one of them. Later sections use the next numbers and do not renumber the list above.
 
-[13] S&P Capital IQ, Union Pacific valuation: trading comps, precedent transactions, and discounted cash flow. Local file: `UNP/unp_valuation.pdf`, with the workbook in `UNP/Union Pacific Corporation_UNP(NYSE)_Valuation/`.
+[13] S&P Capital IQ, Union Pacific valuation: trading comps, precedent transactions, and discounted cash flow. Local file: `UNP/unp_valuation.pdf`, with the workbook in `UNP/Union Pacific Corporation_UNP(NYSE)_Valuation/`. The trading-comps sheet is the source for the peer multiples, including enterprise value to EBITDA and enterprise value to revenue. Page 7 of the PDF is the source for the 3.95% risk-free rate, the 4.46% equity risk premium, the adjusted beta of 0.50, and the 5.71% WACC built from that beta. Section 3 uses the risk-free rate and the premium. It does not use the 0.50 beta or the 5.71% WACC. The cash-flow estimate uses the forward enterprise-value-to-EBITDA median. The comparables estimate uses the trailing enterprise-value-to-EBITDA median. The revenue multiple is calculated and is not the exit.
 
 [14] S&P Capital IQ, Union Pacific quarterly financials, first quarter 2023 through third quarter 2026. Local folder: `UNP/Union Pacific Corporation_UNP(NYSE)_Quarterly/`.
 
-[15] S&P Capital IQ, Union Pacific annual balance sheet, key statistics, fiscal 2026 consensus, and capital structure. Local folder: `UNP/Union Pacific Corporation_UNP(NYSE)_Annual/`. The income statement and cash flow in that folder are [7].
+[15] S&P Capital IQ, Union Pacific annual balance sheet, key statistics, and capital structure. Local folder: `UNP/Union Pacific Corporation_UNP(NYSE)_Annual/`. The income statement and cash flow in that folder are [7]. The consensus means are [12]. `Key Stats.csv` in this folder prints 2026 and 2027 operating income of $11,026.78 million and $12,040.29 million. Those two cells are an earlier print. The forecast uses [12].
 
 [16] S&P Capital IQ, Norfolk Southern annual financials, including fiscal 2026 consensus. Local folder: `NSC/Norfolk Southern Corporation_NSC(NYSE)_Annual/`.
 

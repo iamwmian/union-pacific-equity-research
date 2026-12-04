@@ -36,9 +36,23 @@ One page to keep open while reading. Each term is the meaning used in this repor
 
 **Enterprise value.** What it would take to buy the whole business: the value of the shares plus debt, minus cash. Section 3 applies it to peer multiples.
 
-**WACC.** The weighted average cost of capital. The required return on the money invested in the business, blending the return shareholders require and the after-tax interest rate on debt. Section 3 computes it.
+**Beta.** How much the stock has moved with the S&P 500. This report uses 0.85, from five years of monthly prices. A higher beta means shareholders require a higher return.
 
-**Discounted cash flow.** A value found by estimating future cash flows and discounting them back to today at the WACC.
+**Cost of equity.** The return shareholders require. It is the risk-free rate plus beta times the equity risk premium. The risk-free rate is 3.95% and the premium is 4.46%, both from the valuation file. The beta in that calculation is 0.85. The same file prints an adjusted beta of 0.50. This report uses 0.85.
+
+**WACC.** The weighted average cost of capital. The required return on the money invested in the business, blending the cost of equity and the after-tax interest rate on debt. The weights are the market value of the shares and the debt.
+
+**Unlevered free cash flow.** Cash the business produces for both lenders and shareholders. It is operating profit after tax, plus depreciation, minus capital spending, minus the increase in working capital. Interest is not subtracted here. The discount rate is the WACC.
+
+**Terminal value.** The value, at the end of the forecast, of the cash flows after the last forecast year. This report uses the peer median of enterprise value to EBITDA times 2028 EBITDA. The forward median is the exit. A revenue multiple is on the same sheet and is not the exit.
+
+**Discounted cash flow.** A value found by estimating future unlevered free cash flows, adding the terminal value, and discounting both back to today at the WACC. Debt and cash are then subtracted or added to reach the value of the shares.
+
+**Trading comparable.** A rival’s stock-market multiple applied to Union Pacific. Both the comparables price and the cash-flow exit use enterprise value divided by EBITDA. The rivals are CSX, Canadian National, and Canadian Pacific Kansas City.
+
+**Net debt.** Debt minus cash and short-term investments. Enterprise value minus net debt is the value of the shares.
+
+**Synergy.** Extra profit management says the combined railroad would earn after a close, from new revenue or lower cost. It is a management estimate. It is not in the standalone consensus.
 
 **Debt / EBITDA.** Total or net debt divided by EBITDA. Lenders and rating agencies use it as a measure of leverage.
 
@@ -47,3 +61,5 @@ One page to keep open while reading. Each term is the meaning used in this repor
 **(EBITDA − capital spending) / (interest + principal).** The same test after subtracting capital spending, which is cash the railroad has to spend to keep the network fit.
 
 **Surface Transportation Board.** The federal board that must approve the Norfolk Southern acquisition before it can close.
+
+**Precedent transaction.** The price paid in an earlier deal, expressed as a multiple. The only railroad deal in the file that values this situation is Union Pacific’s own agreement to buy Norfolk Southern. That multiple is what Union Pacific offered for Norfolk Southern. It is not a multiple for Union Pacific’s own shares.
