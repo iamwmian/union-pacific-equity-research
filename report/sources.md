@@ -1,0 +1,49 @@
+# Sources
+
+Every section of this report cites this list. A number in the text, such as [1], means the row below. A figure is cited only when the document is in this project. News articles, earnings-call transcripts, and filings that are not in the folder are not given a number.
+
+Licensed Capital IQ files stay in `UNP/` and `NSC/` and are not part of the public repository. This page names them. It does not contain the files.
+
+## Cited in section 1
+
+[1] Union Pacific Corporation, Form 10-K for the year ended 31 December 2025, filed 6 February 2026. Business description, freight revenue by commodity, carloads, revenue per car, operating expenses, operating statistics, route miles, locomotives, fuel price, fuel surcharge, capital-program language, officers, and the median employee figure of $107,889. Local file: `UNP/unp_10k_fy2025.pdf`.
+
+[2] Union Pacific Corporation, Form 10-Q for the quarter ended 30 September 2026, filed 22 October 2026. Merger consideration: about 225 million shares and about $20 billion of cash, and the $2.5 billion termination fee. Local file: `UNP/unp_10q_2026q3.pdf`.
+
+[3] Union Pacific Corporation, earnings release, 22 October 2026. Third-quarter operating ratio, carloads, diluted earnings per share, and the $3.5 billion capital plan. Local file: `UNP/unp_earnings_release_2026q3.pdf`.
+
+[4] S&P Capital IQ, *Union Pacific Corporation* company report. Long business description, products and services, competitors, customers, suppliers, people summary, compensation, and the document list that includes the investor presentation titled “America’s First Transcontinental Railroad,” dated 30 April 2026. Local file: `UNP/unp_capitaliq_report.pdf`.
+
+[5] S&P Capital IQ, Union Pacific Corporation company profile. Holder percentages, institutional ownership, and float. Local file: `UNP/unp_company_profile.pdf`.
+
+[6] S&P Capital IQ, Union Pacific Corporation public information book, 3 December 2026. Company summary, including the $301.96 price and the A− rating, and executive biographies. Local file: `UNP/unp_public_information_book.pdf`.
+
+[7] S&P Capital IQ, Union Pacific annual financials. Income statement and cash flow for fiscal years 2021 through 2025, including diluted earnings per share, dividends, cash capital expenditure, and share repurchases. Local files: `UNP/Union Pacific Corporation_UNP(NYSE)_Annual/Income Statement.csv` and `Cash Flow.csv`.
+
+[8] S&P Capital IQ, Union Pacific stock chart, monthly through 4 December 2026. Closing price $301.96 and 594,250,416 shares. Local file: `UNP/Union Pacific Corporation_UNP(NYSE)_Stock Chart/Union Pacific Corporation_UNP(NYSE)_Stock Chart.csv`.
+
+[9] S&P Capital IQ, deal profile, Union Pacific Corporation to acquire Norfolk Southern Corporation, downloaded 2 December 2026. Agreement date, consideration of one share plus $88.82, shareholder approval, Surface Transportation Board status, and the expected close. Local file: `NSC/Union Pacific Corporation to acquire Norfolk Southern Corporation_Deal Profile/unp_nsc_deal_profile.pdf`.
+
+[10] Union Pacific Corporation, Form 10-K leadership page, board of directors and senior management. Local file: `UNP/unp_leadership.png`.
+
+[11] S&P Capital IQ, table extract from the Form 10-K in [1]. Commodity revenue, carloads, operating expenses, operating statistics, track, locomotives, officers, and the debt-maturity table. The extract is machine-read. Figures used in the report were checked against [1]. Local folder: `UNP/Union Pacific Corporation_UNP(NYSE)_10-K Tables/`.
+
+[12] S&P Capital IQ Estimates, standalone Union Pacific means for 2026, 2027, and 2028, recorded in `UNP/Union Pacific Corporation_UNP(NYSE)_Annual/FOOTNOTES.md` from the estimates screens dated in October and December 2026. Fiscal 2026 interest expense, the tax rate, and the dividend were checked against `Consensus.csv`. Fiscal 2027 and 2028 are not in that downloaded file. Revenue, EBITDA, EBIT, net income, and earnings per share for those years also appear on the key-statistics pages of [4].
+
+## On file for later sections
+
+These documents are in the project. Section 1 does not cite every one of them. Later sections use the next numbers and do not renumber the list above.
+
+[13] S&P Capital IQ, Union Pacific valuation: trading comps, precedent transactions, and discounted cash flow. Local file: `UNP/unp_valuation.pdf`, with the workbook in `UNP/Union Pacific Corporation_UNP(NYSE)_Valuation/`.
+
+[14] S&P Capital IQ, Union Pacific quarterly financials, first quarter 2023 through third quarter 2026. Local folder: `UNP/Union Pacific Corporation_UNP(NYSE)_Quarterly/`.
+
+[15] S&P Capital IQ, Union Pacific annual balance sheet, key statistics, fiscal 2026 consensus, and capital structure. Local folder: `UNP/Union Pacific Corporation_UNP(NYSE)_Annual/`. The income statement and cash flow in that folder are [7].
+
+[16] S&P Capital IQ, Norfolk Southern annual financials, including fiscal 2026 consensus. Local folder: `NSC/Norfolk Southern Corporation_NSC(NYSE)_Annual/`.
+
+[17] S&P Capital IQ, Norfolk Southern quarterly financials. Local folder: `NSC/Norfolk Southern Corporation_NSC(NYSE)_Quarterly/`.
+
+## Not a source
+
+A Capital IQ chat produced a longer index that names other Form 10-Q and Form 8-K filings, earnings-call transcripts, conference presentations, and news articles. Those documents are not in this folder, so they are not cited. Estimates that were read from that chat and then checked against a file in this list are cited to the file, not to the chat.
