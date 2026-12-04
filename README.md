@@ -6,17 +6,11 @@ TECH STACK: CURSOR IDE, MICROSOFT EXCEL, S&P CAPITAL IQ PRO, PYTHON
 
 ## What is in this repository
 
-This public repository holds the finished report, the financial statements built for the analysis, and the visuals. Capital IQ downloads stay on the local machine. Those files are licensed to a university account and are not part of the published project. The course outline stays local as well. It is the assignment brief, not part of the research.
-
-Add finished work here:
-
-- `report/` for the written report
-- `visuals/` for charts and exhibits
-- financial statements built for the analysis, in Excel, alongside the report
+This public repository holds the finished report, the financial statements built for the analysis, and the visuals. 
 
 ## Local data layout
 
-The working files use one folder pattern: `{Company}_{TICKER}(EXCHANGE)_{Document}`. Each workbook sits in a folder of the same name, with one CSV per sheet. The CSV name matches the sheet name. Short PDFs sit in the company folder.
+The working files use one folder pattern: `{Company}_{TICKER}(EXCHANGE)_{Document}`.
 
 ```
 UNP/
