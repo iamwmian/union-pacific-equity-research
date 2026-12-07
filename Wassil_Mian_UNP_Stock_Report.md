@@ -74,23 +74,37 @@ The five graded sections follow the course outline. Norfolk Southern is a scenar
 
 # Definitions
 
-**Railroad / Class I.** Union Pacific hauls other companies’ freight. Class I peers in this report: CSX, Canadian National, Canadian Pacific Kansas City. BNSF is Class I but privately owned (Berkshire). Norfolk Southern is Class I and the agreed acquisition target.
+**Railroad / Class I.** Union Pacific hauls other companies’ freight — it does not make the grain, cars, or chemicals. Class I peers in this report: CSX, Canadian National, Canadian Pacific Kansas City. BNSF is Class I but privately owned (Berkshire). Norfolk Southern is Class I and the agreed acquisition target.
 
-**Route mile / carload / average revenue per car.** Route miles operated (32,889 at year-end 2025; 26,294 owned). A carload is one paid load. Average revenue per car is freight revenue ÷ revenue carloads.
+**Route mile / carload / average revenue per car.** Route miles operated (32,889 at year-end 2025; 26,294 owned; rest under trackage rights or leases). A carload is one paid load (or one container in carload statistics). Average revenue per car is freight revenue ÷ revenue carloads — average price of one load, not a price list.
 
 **Bulk / Industrial / Premium.** Bulk: grain, fertilizer, food, coal. Industrial: chemicals, metals, forest, energy. Premium: vehicles, auto parts, intermodal.
 
-**Operating ratio.** Operating expenses ÷ operating revenue. Lower is better (2025: 59.8%).
+**Intermodal.** Freight in a container or trailer that can switch among ship, rail, and truck without unpacking.
+
+**Gateway.** Where UNP hands freight to, or receives it from, another railroad, a port, or the Mexican or Canadian border. UNP is the only railroad serving all six major Mexico gateways.
+
+**Operating expenses / operating ratio.** Cost of running the railroad (pay, fuel, services, depreciation, rents, other) — interest is not in this total. Operating ratio = operating expenses ÷ operating revenue. Lower is better (2025: 59.8% = 59.8¢ of cost per $1 of revenue).
+
+**Depreciation / capital spending.** Depreciation is the non-cash portion of track, locomotives, and other long-lived assets assigned to this year’s income. Capital spending is cash spent to replace and expand the network. Cash CapEx was $3,791m in 2025; the company’s described 2025 capital *program* was about $3.5bn — different measurements. CapEx becomes depreciation over the asset’s life.
 
 **EBITDA.** Operating income + depreciation on the historical income statement. Section 4 uses that (and consensus EBITDA). Section 3 comparables use trading-comps EBITDA of $13,604 million (LTM to 30 Sep 2026), which includes equity income.
 
-**Unlevered free cash flow / WACC / terminal value.** UFCF = EBIT(1−t) + D&A − CapEx − ΔNWC (ΔNWC = 0 here). WACC blends cost of equity and after-tax debt cost at market weights. Terminal value exits at a peer EV/EBITDA multiple on 2028 EBITDA.
+**Free cash flow / unlevered free cash flow.** Free cash flow is cash after spending required to keep the business running — built here from cash-flow lines; a printed Cap IQ “free cash flow” mean is not used. UFCF = EBIT(1−t) + D&A − CapEx − ΔNWC (ΔNWC = 0 here). Interest is not subtracted; the discount rate is WACC. In Section 3, 2026 UFCF is Q4 consensus only because net debt is measured at 30 Sep 2026.
 
-**Band.** ±10% of $301.96 on 4 Dec 2026 → $271.76–$332.16. Section 5 uses the comparables price as the base case.
+**Diluted shares / consensus.** Diluted shares include stock awards that could become shares; EPS uses that count. Consensus is the Cap IQ analyst-mean forecast for standalone UNP — not a company promise. The file also prints high/low; this report uses the mean unless a scenario says otherwise.
 
-**Credit metrics.** Debt/EBITDA; EBITDA/(interest+principal); (EBITDA−CapEx)/(interest+principal). Net debt = debt − cash.
+**Enterprise value / net debt.** EV = equity market value + debt − cash (what it would take to buy the whole business). Net debt = debt − cash and short-term investments. EV − net debt = equity value.
 
-**Synergy / STB.** Management synergy estimates are not in consensus. The Surface Transportation Board must approve the Norfolk Southern deal.
+**Beta / cost of equity / WACC.** Beta (0.85 here, 5y monthly vs S&P 500) measures how much the stock moves with the market. Cost of equity = rf + β × ERP = 3.95% + 0.85 × 4.46% = **7.741%** (valuation file; adjusted beta 0.50 on that file is **not** used). WACC blends cost of equity and after-tax debt cost at market weights of equity and debt.
+
+**Terminal value / DCF / trading comparable.** Terminal value = peer-median EV/EBITDA × 2028 EBITDA (forward median is the exit; a revenue multiple on the same sheet is calculated and not used). DCF discounts forecast UFCFs plus terminal value at WACC, then subtracts net debt. Trading comps apply a rival’s market multiple to UNP — peers CSX, CN, CPKC; both the comps price and the DCF exit use EV/EBITDA; comps apply the trailing peer median to trading-comps EBITDA $13,604m.
+
+**Band.** ±10% of $301.96 on 4 Dec 2026 → $271.76–$332.16. DCF at today’s forward peer multiple is outside; a historical-average exit puts that DCF inside. Section 5 uses the comparables price as the base case.
+
+**Credit metrics.** Debt/EBITDA (outline’s first leverage metric); net debt/EBITDA after cash; EBITDA/(interest+principal); (EBITDA−CapEx)/(interest+principal). Company adjusted debt/EBITDA 2.4× at 30 Sep 2026 is a third reading from the earnings release.
+
+**Synergy / STB / precedent transaction.** Synergy = extra combined-railroad profit management estimates after a close — not in standalone consensus. The Surface Transportation Board must approve the Norfolk Southern deal. Precedent transaction = price paid in an earlier deal as a multiple; the only railroad deal in the file that values this situation is UNP’s own NS agreement — 13.68× EBITDA at announcement, 16.69× on the current mark. Neither is a multiple for UNP’s own shares.
 
 ---
 
@@ -104,14 +118,16 @@ This section describes the western railroad today. The Norfolk Southern agreemen
 
 ## What it sells, and to whom
 
-In 2025 freight revenue was $23,220 million; other revenue $1,290 million; total operating revenue $24,510 million. Mexico-touching freight was $2.9 billion. No customer is named with a revenue share in the 10-K.
+In 2025 freight revenue was $23,220 million; other revenue $1,290 million (of which $718m from other subsidiaries and $475m accessorial charges around a shipment); total operating revenue $24,510 million. Mexico-touching freight was $2.9 billion. No customer is named with a revenue share in the 10-K. Cap IQ discloses named shippers (e.g. Peabody and Foresight for coal, Schneider for truck-rail) without shares; a $1,200m Westinghouse Air Brake figure on that page is a **supplier**, not customer revenue. Named service products beyond the haul include demurrage, Arrowedge, and AutoFlex — not broken out as separate revenue.
 
-| Group | What moves | 2025 revenue | Share |
-|---|---|---:|---:|
-| Industrial | Chemicals/plastics, metals/minerals, forest, petroleum/LPG, soda ash | $8,604m | 37% |
-| Bulk | Grain, fertilizer, food/refrigerated, coal/renewables | $7,586m | 33% |
-| Premium | Vehicles, auto parts, domestic & international containers | $7,030m | 30% |
-| **Freight total** | | **$23,220m** | **100%** |
+Industrial is the largest group (also construction materials, waste, salt, roofing, sand). Lumber moves from the Pacific Northwest and Western Canada into homebuilding; soda ash from southwestern Wyoming and California. Bulk connects Midwest/Western grain to PNW and Gulf export terminals and Mexico, and hauls Powder River Basin coal to power plants. Premium is the consumer and auto franchise: UNP is the largest automotive carrier west of the Mississippi, reaches 40+ vehicle distribution centers and six assembly plants, and moves international 20-/40-foot boxes through West Coast ports plus domestic containers for intermodal marketers and truckload carriers.
+
+| Group | What moves | Who pays | 2025 revenue | Share |
+|---|---|---|---:|---:|
+| Industrial | Chemicals/plastics, metals/minerals, forest, petroleum/LPG, soda ash | Manufacturers, energy, construction | $8,604m | 37% |
+| Bulk | Grain, fertilizer, food/refrigerated, coal/renewables | Farms, processors, fertilizer, power | $7,586m | 33% |
+| Premium | Vehicles, auto parts, domestic & international containers | Automakers/importers, retailers, steamship lines | $7,030m | 30% |
+| **Freight total** | | | **$23,220m** | **100%** |
 
 | | 2023 | 2024 | 2025 |
 |---|---:|---:|---:|
@@ -142,19 +158,19 @@ Intermodal is high volume, low revenue per car. Coal and renewables were $1,786m
 
 Competitors: other railroads, trucks, ships, barges, pipelines — on price, transit time, and service [1][4].
 
-**BNSF** is the main western rival (Berkshire-owned; no public stock). Cap IQ cites BNSF revenue of $24,466m for the twelve months ended 30 Jun 2026 vs UNP 2025 operating revenue of $24,510m — roughly the same size.
+**BNSF** is the main western rival (Berkshire-owned; no public stock). Cap IQ cites BNSF revenue of $24,466m for the twelve months ended 30 Jun 2026 vs UNP 2025 operating revenue of $24,510m — roughly the same size. The same competitor page lists LTM revenue through 30 Sep 2026 of $14,942m for CSX, $12,963m for Norfolk Southern, and $13,325m for J.B. Hunt (truck). Airlines, short-line names, and old Kansas City Southern labels on that page are not competitors used here.
 
 Public Class I peers used later for multiples (excluding the merger partner):
 
-| Railroad | Role |
-|---|---|
-| CSX | Public comparable (East) |
-| Canadian National | Public comparable |
-| Canadian Pacific Kansas City | Public comparable |
-| BNSF | Main operating competitor; no stock |
-| Norfolk Southern | Agreed acquisition; excluded from peer median |
+| Railroad | Where it runs | Role |
+|---|---|---|
+| CSX | Eastern U.S. | Public comparable |
+| Canadian National | Canada, links into U.S. | Public comparable |
+| Canadian Pacific Kansas City | Canada, U.S., Mexico | Public comparable |
+| BNSF | Western U.S., parallel to UNP | Main operating competitor; no stock |
+| Norfolk Southern | Eastern U.S. | Agreed acquisition; excluded from peer median |
 
-Trucks compete across commodities; barges on grain/bulk near rivers and the Gulf. Eastern and Canadian railroads are both connections and long-haul rivals.
+Trucks compete across commodities; barges on grain/bulk near rivers and the Gulf. A shipper can also switch product or origin (natural gas vs coal; grain from a region UNP does not serve). Eastern and Canadian railroads are both connections at gateways and long-haul rivals.
 
 ## Critical inputs and costs
 
@@ -174,9 +190,9 @@ Four inputs drive train cost: labor, diesel, track/equipment wear, and materials
 
 **Diesel.** Average price fell to $2.49/gal in 2025 (−6%). Fuel surcharge recovered $2.3bn of freight revenue in 2025 ($2.6bn in 2024) but lags the pump by up to two months. In 9M 2026 fuel was $2,621m (+46% YoY); Q3 alone $1,040m at $4.21/gal (+69%). Management put ~140 bps of OR pressure on fuel; Q3 OR 59.1% (58.8% adjusted). Freight revenue ex-surcharge rose 6% vs 15% reported revenue growth [3]. Section 4 tests surcharge failure.
 
-**Track and CapEx.** Depreciation $2,465m in 2025. Cash CapEx: $3,606m / $3,452m / $3,791m (2023–25). 2026 capital plan: $3.5bn (22 Oct 2026) [3].
+**Track and CapEx.** Depreciation $2,465m in 2025 (mostly road property: rail, ties, ballast). Cash CapEx: $3,606m / $3,452m / $3,791m (2023–25). The 10-K (6 Feb 2026) described a 2026 plan of ~$3.3bn; on 22 Oct 2026 the company stated **$3.5bn** — the later figure is the one still in effect [1][3]. This year’s CapEx does not all land in this year’s expense.
 
-**Materials/services.** Purchased services and materials $2,626m — contractors, maintenance, joint facilities, crew lodging, intermodal trucking.
+**Materials/services.** Purchased services and materials $2,626m — contractors, maintenance, joint facilities, crew lodging, intermodal trucking. Cap IQ supplier disclosures (not a split of that line): Westinghouse Air Brake $1,200m since 2013; TTX railcar pool $70m since 2020.
 
 ## Management quality
 
@@ -224,7 +240,7 @@ Two limits belong next to that record: diesel price and union wage rates are not
 
 ## Pending acquisition
 
-On 29 July 2025 UNP agreed to acquire Norfolk Southern: one UNP share + $88.82 cash per NS share. ~225 million new UNP shares and ~$20bn cash (new debt + ops cash). Either side may owe a $2.5bn termination fee. Shareholders approved; STB has not. Expected close: 3Q/4Q 2027. Forecasts and valuations below are standalone unless a scenario says otherwise [2][4][9].
+On 29 July 2025 UNP agreed to acquire Norfolk Southern — billed as a modern “America’s First Transcontinental Railroad” (investor presentation 30 Apr 2026): one UNP share + $88.82 cash per NS share. ~225 million new UNP shares and ~$20bn cash (new debt + ops cash). Either side may owe a $2.5bn termination fee. Shareholders approved; STB has not. Expected close: 3Q/4Q 2027. Forecasts and valuations below are standalone unless a scenario says otherwise [2][4][9].
 
 ---
 
