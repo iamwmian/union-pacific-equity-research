@@ -361,6 +361,10 @@ Contractual principal at 31 Dec 2025: 2026 $1,521; 2027 $1,291; 2028 $1,239; 202
 
 Interest + principal coverage vs consensus EBITDA ≈ 4.9× / 5.9× / 6.4×. Section 4 uses these lines.
 
+![Financial forecasts — income trend and supplemental bridge](report/2_UNP_Forecasts.png)
+
+*Source: Cap IQ annuals [7][15] and consensus means [12]. Cream band = forecast years. Top: revenue, EBITDA, diluted EPS. Bottom: CapEx, D&A, and consensus YE net debt (standalone).*
+
 ---
 
 # 3. Valuation

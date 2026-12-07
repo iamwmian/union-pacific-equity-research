@@ -1,6 +1,6 @@
 {
   "title": "Union Pacific valuation visuals — reproduction guide",
-  "purpose": "Techniques and formatting used to generate the six PNGs now in report/. Rebuild with matplotlib + pandas + pytest if needed.",
+  "purpose": "Techniques and formatting used to generate the PNGs now in report/. Rebuild with matplotlib + pandas + pytest if needed.",
   "stack": {
     "language": "Python 3",
     "libraries": ["matplotlib", "numpy", "pandas", "pytest"],
@@ -10,6 +10,7 @@
   },
   "files_in_report": [
     "1_UNP_Leadership.png",
+    "2_UNP_Forecasts.png",
     "3_UNP_Football_Field.png",
     "3_UNP_Price.png",
     "3_UNP_Valuation.png",
@@ -95,6 +96,19 @@
       "chrome_frac": 0.175,
       "footer_frac": 0.045,
       "sections": ["BOARD OF DIRECTORS", "SENIOR MANAGEMENT"]
+    },
+    "2_UNP_Forecasts": {
+      "type": "dual-panel forecast bridge",
+      "technique": "Two stacked axes sharing year labels; cream axvspan on 2026E–2028E; top grouped bars revenue/EBITDA ($bn) + EPS line on twin axis; bottom CapEx/D&A bars + net debt line on twin axis; endpoint $bn labels; one-line footer with parse_math=False",
+      "axes_example": [[0.08, 0.48, 0.84, 0.32], [0.08, 0.14, 0.84, 0.26]],
+      "series": {
+        "revenue_m": [24119, 24250, 24510, 27396, 28966, 30210],
+        "ebitda_m": [11452, 12166, 12438, 13683, 14759, 15739],
+        "eps": [10.45, 11.09, 11.98, 13.17, 14.39, 15.7],
+        "capex_m": [3606, 3452, 3791, 3486, 3574, 3777],
+        "da_m": [2318, 2398, 2465, 2559, 2649, 2737],
+        "net_debt_m": [33108, 31427, 31306, 26657, 23546, 20565]
+      }
     },
     "3_UNP_Football_Field": {
       "type": "horizontal football field",
