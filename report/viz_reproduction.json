@@ -1,0 +1,142 @@
+{
+  "title": "Union Pacific valuation visuals — reproduction guide",
+  "purpose": "Techniques and formatting used to generate the six PNGs now in report/. Rebuild with matplotlib + pandas + pytest if needed.",
+  "stack": {
+    "language": "Python 3",
+    "libraries": ["matplotlib", "numpy", "pandas", "pytest"],
+    "output": "PNG only",
+    "dpi": 220,
+    "default_figsize_inches": [12.0, 6.9]
+  },
+  "files_in_report": [
+    "1_UNP_Leadership.png",
+    "3_UNP_Football_Field.png",
+    "3_UNP_Price.png",
+    "3_UNP_Valuation.png",
+    "4_UNP_Risk.png",
+    "5_UNP_Recommendation.png"
+  ],
+  "key_numbers": {
+    "as_of": "4 December 2026",
+    "market_price": 301.96,
+    "band": [271.76, 332.16],
+    "comparables": 316.25,
+    "equal_weight_average": 327.97,
+    "cash_flow": 339.69,
+    "comps": { "cn": 269.88, "csx_median": 316.25, "cpkc": 341.81 },
+    "monthly_range": { "low": 231.32, "high": 304.0 },
+    "hold": 301.96,
+    "exit_if_approved": 298.06,
+    "note": "Equal-weight average must equal mean(comparables, cash_flow). Month-end prices = Cap IQ market value / shares (not Share Price column)."
+  },
+  "design_system": {
+    "colors": {
+      "market_navy": "#0A2338",
+      "comparables_blue": "#0A5C9C",
+      "average_green_inside": "#0A6B3C",
+      "cash_flow_brown_outside": "#9A3F0C",
+      "band_fill": "#C8E6D0",
+      "band_alpha": 0.55,
+      "band_edge": "#7CB890",
+      "neutral_gray": "#8A94A0",
+      "text": "#061018",
+      "muted_chrome": "#2A3544",
+      "page": "#F7F8FA",
+      "plot_face": "#FFFFFF",
+      "hold_cream": "#E8DCC8",
+      "exit_red": "#B71C1C",
+      "row_alt": "#F0F3F6"
+    },
+    "typography": {
+      "font_preference": ["Inter", "Helvetica Neue", "Helvetica", "Arial", "DejaVu Sans"],
+      "title_pt": 22,
+      "subtitle_pt": 14,
+      "meta_pt": 11,
+      "footer_pt_base": 9.5,
+      "label_pt": 12,
+      "tick_pt": 11,
+      "value_pt": 13.5,
+      "status_pt": 11.5,
+      "meta_and_footer": "bold, color #2A3544",
+      "footer_rule": "Always one line; scale fontsize down by string length so it fits ~11 inches usable width"
+    },
+    "chrome_layout_figure_fraction": {
+      "title_xy": [0.06, 0.97],
+      "subtitle_xy": [0.06, 0.93],
+      "meta_xy": [0.06, 0.885],
+      "footer_xy": [0.04, 0.032],
+      "axes_bottom_min": 0.18,
+      "axes_top_target": 0.8,
+      "rule": "Leave clear air between meta and axes; leave clear air between axes/xlabel and one-line footer"
+    },
+    "money_formatting": {
+      "pattern": "${value:,.2f}",
+      "range_pattern": "$low  –  $high (spaced en dash)",
+      "critical": "Pass parse_math=False on every matplotlib text/annotate that contains $. Two unescaped $ signs trigger mathtext and mangle labels (e.g. monthly range).",
+      "money_bbox": {
+        "boxstyle": "round,pad=0.18,rounding_size=0.15",
+        "facecolor": "#FFFFFF",
+        "edgecolor": "none",
+        "alpha": 0.92
+      }
+    },
+    "status_logic": {
+      "inside_band": "band_low <= value <= band_high → green #0A6B3C",
+      "outside_band": "else → brown #9A3F0C",
+      "label": "Inside|Outside ±pct vs market (use Unicode minus −)"
+    }
+  },
+  "charts": {
+    "1_UNP_Leadership": {
+      "type": "card grid org chart",
+      "technique": "Full-figure axes in inch coordinates; 3-column cards with navy left accent bar; per-row card height = tallest card in that row; chrome_h and footer_h scale as fractions of page_h so title/meta never overlap BOARD OF DIRECTORS",
+      "chrome_frac": 0.175,
+      "footer_frac": 0.045,
+      "sections": ["BOARD OF DIRECTORS", "SENIOR MANAGEMENT"]
+    },
+    "3_UNP_Football_Field": {
+      "type": "horizontal football field",
+      "technique": "Vertical valuation band + market axvline; barh for ranges; diamond markers for point estimates; right-side callouts via fig.text mapped from data-y to figure fraction (set ylim BEFORE placing callouts); xlabel drawn with fig_text below axes so it never covers tick numbers",
+      "axes_example": [0.2, 0.22, 0.5, 0.58],
+      "rows": ["REFERENCE month-end range", "COMPARABLES CN–CPKC bar + CSX diamond", "AVERAGE diamond", "CASH FLOW diamond"]
+    },
+    "3_UNP_Price": {
+      "type": "month-end line chart",
+      "technique": "axhspan band + reference hlines + thick line with markers; extreme $ labels with MONEY_BBOX; band edge $ on right via yaxis transform; legend inside axes; single-line x ticks (e.g. Dec '25) to avoid footer collision",
+      "axes_example": [0.09, 0.2, 0.78, 0.6],
+      "ylim": [220, 365]
+    },
+    "3_UNP_Valuation": {
+      "type": "value-per-share bars",
+      "technique": "Bars from y0=200; band axhspan; market dashed hline; $ and status labels above bars with MONEY_BBOX and parse_math=False",
+      "axes_example": [0.09, 0.18, 0.84, 0.64],
+      "ylim": [200, 415]
+    },
+    "4_UNP_Risk": {
+      "type": "scenario table",
+      "technique": "Axes as table canvas; section header bars with distinct colors; alternating row fills; share prices colored by band status; condensed one-line footer so long coverage note never clips",
+      "figsize": [12.0, 7.4],
+      "section_colors": {
+        "standalone": "#1A3A52",
+        "nsc": "#3D342C",
+        "diesel": "#1E3F52",
+        "growth_stalls": "#1A3D2E"
+      }
+    },
+    "5_UNP_Recommendation": {
+      "type": "hold-period decision chart",
+      "technique": "History line through Nov 2026; axvspan cream wash for hold window; hold/comps/exit hlines; stagger right $ callouts with leader lines + MONEY_BBOX; period labels (Do not buy / Reassess) inside axes so they never collide with wrapped meta",
+      "axes_example": [0.09, 0.18, 0.67, 0.64],
+      "ylim": [230, 350]
+    }
+  },
+  "reproduction_checklist": [
+    "Trace every displayed number to Cap IQ / report sources; assert equal_weight_average == mean(comparables, cash_flow)",
+    "Use parse_math=False for any string containing $",
+    "Keep footer as a single line; shrink fontsize by length; place in footer band under axes",
+    "Keep axes bottom >= ~0.18 figure fraction so xlabel/ticks never overlap footer",
+    "Leave a clear gap between bold meta line and plot top",
+    "Color language: navy=market, blue=comparables, green=inside/average, brown=outside/cash flow, red=exit",
+    "Export PNG only at dpi=220; page facecolor #F7F8FA"
+  ]
+}

@@ -12,7 +12,7 @@ A1. The base case is standalone Union Pacific. Consensus net debt falls from $26
 
 A2. There is no consensus for the change in net working capital [12]. Operating net working capital, defined below, is held at the 2025 level of −$185 million. The change is zero in each forecast year. Over 2021–2025 the cash-flow change in net working capital was −275, +125, +327, −247, and +313. The average is about +$49 million. Zero is inside that range. It is not a trend.
 
-A3. Cash and short-term investments are held at the 30 September 2026 level of $3,086 million [14]. Total debt in the forecast equals consensus net debt plus that cash balance.
+A3. Cash and short-term investments are held at the 30 September 2026 level of $3,086 million [14]. Total debt in the forecast equals consensus net debt plus that cash balance. Consensus net debt falls by about $6.1 billion from the end of 2026 to the end of 2028, while consensus interest stays near $1.23 billion and contractual principal due in 2026–2028 totals only $4.1 billion [12] [11]. The files therefore point to cash building up, or to debt reduction beyond the maturity schedule, not to a full early refinance of the book. Holding cash flat puts that gap into the debt line and into the balancing item in A5.
 
 A4. Net property, plant, and equipment starts at the 2025 balance of $59,936 million [15]. Each year it increases by the consensus capital-spending mean and decreases by the consensus depreciation mean. Asset sales are not forecast.
 
@@ -45,20 +45,21 @@ History is the Capital IQ income statement [7]. Operating income on that stateme
 | Depreciation and amortization | 2,318 | 2,398 | 2,465 | 2,559 | 2,649 | 2,737 |
 | EBITDA, as reported or consensus | 11,452 | 12,166 | 12,438 | 13,683 | 14,759 | 15,739 |
 | Interest expense | 1,340 | 1,269 | 1,309 | 1,256 | 1,230 | 1,229 |
-| Income tax expense | 1,854 | 2,047 | 2,028 | — | — | — |
+| Income before tax | 8,233 | 8,794 | 9,166 | 10,179 | 11,147 | 12,046 |
+| Income tax expense | 1,854 | 2,047 | 2,028 | 2,352 | 2,624 | 2,831 |
 | Net income | 6,379 | 6,747 | 7,138 | 7,812 | 8,531 | 9,234 |
 | Diluted earnings per share | $10.45 | $11.09 | $11.98 | $13.17 | $14.39 | $15.70 |
 | Average diluted shares, millions | 610.2 | 608.6 | 595.9 | 594.0 | 594.0 | 590.3 |
 
 **In short.** The years through 2025 are results. The years marked E are the analysts’ average forecast for Union Pacific on its own. Those forecasts have profit rising through 2028.
 
-The 2026–2028 net-income and per-share lines are normalized consensus means. The 2023–2025 lines are as reported. Capital IQ’s own “normalized” net income inside the historical file is a different calculation and is not used.
+The 2026–2028 net-income and per-share lines are normalized consensus means. The 2023–2025 lines are as reported. Capital IQ’s own “normalized” net income inside the historical file is a different calculation and is not used. Historical operating income is the Capital IQ line of $9,973 million in 2025. Revenue of $24,510 million minus the operating-expense table in section 1 ($14,664 million) is $9,846 million. The $127 million gap is a Cap IQ classification difference. This section stays on the Cap IQ and consensus lines.
 
 Consensus EBITDA is not the sum of consensus operating income and consensus depreciation. The sums are $13,580 million, $14,683 million, and $15,672 million. The consensus EBITDA means are $103 million, $76 million, and $67 million higher. Both sets are printed. Neither is forced to equal the other (A7).
 
-A check that is also not forced: operating income minus interest, taxed at the consensus rate of 23.11%, 23.54%, and 23.50%, produces net income of about $7,508 million, $8,261 million, and $8,955 million. The consensus net-income means are $7,812 million, $8,531 million, and $9,234 million. The difference is left in view. Earnings per share follow the net-income mean, not this check. Dividing $7,812 million by 594.0 million shares is $13.15, against the consensus $13.17. The pennies are rounding across analyst sets.
+The 2023–2025 pretax line is Capital IQ income before tax including unusual items [7]. The 2026–2028 pretax line is the normalized consensus mean [12]. The forecast tax row is that consensus pretax times the consensus tax rate: $10,179 million, $11,147 million, and $12,046 million at 23.11%, 23.54%, and 23.50%. Those products are $2,352 million, $2,624 million, and $2,831 million. Pretax minus that tax is within $19 million of the consensus net-income mean in each year. The gap that remains when operating income minus interest is taxed the same way is mostly other income: about $414 million, $343 million, and $340 million on the consensus pretax line. Earnings per share follow the net-income mean. Dividing $7,812 million by 594.0 million shares is $13.15, against the consensus $13.17. The pennies are rounding across analyst sets.
 
-Revenue growth on these means is 11.8% in 2026, 5.7% in 2027, and 4.3% in 2028. The EBITDA margin on the consensus pair is 49.9%, 50.9%, and 52.1%.
+Revenue growth on these means is 11.8% in 2026, 5.7% in 2027, and 4.3% in 2028. The 2026 jump is not unexplained volume alone. In the third quarter of 2026, operating revenue rose 15% while freight revenue excluding the fuel surcharge rose 6% [3]. The consensus $27,396 million embeds that surcharge. The EBITDA margin on the consensus pair is 49.9%, 50.9%, and 52.1%.
 
 ## Balance sheet
 
@@ -151,7 +152,7 @@ Historical debt and cash are [15]. The 30 September 2026 point is [14]. Consensu
 | Thereafter | 27,412 |
 | Total principal at 31 December 2025 | 33,492 |
 
-The forecast does not set debt equal to this maturity schedule. Maturities say what must be repaid or refinanced. The consensus says what analysts think net debt will be if the company stays independent. Those are the amounts used in the balance sheet.
+The forecast does not set debt equal to this maturity schedule. Maturities say what must be repaid or refinanced. The consensus says what analysts think net debt will be if the company stays independent. Those are the amounts used in the balance sheet. From the end of 2025 to the end of 2028, consensus net debt falls by about $10.7 billion while principal due in 2026–2028 is $4.1 billion and interest barely moves [12] [11]. That combination is the cash-build reading in A3, not a claim that every dollar of the decline is a scheduled repayment.
 
 | | 2026E | 2027E | 2028E |
 |---|---:|---:|---:|

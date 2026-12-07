@@ -26,7 +26,7 @@ One page to keep open while reading. Each term is the meaning used in this repor
 
 **Capital spending.** Cash spent to replace and expand track, equipment, and facilities. In the cash-flow statement this line was $3,791 million in 2025. The company also described its 2025 capital program as about $3.5 billion. Those two figures are not the same measurement.
 
-**EBITDA.** Earnings before interest, taxes, depreciation, and amortization. It is profit before the cost of debt, taxes, and the non-cash wear on assets. On the historical income statement it is operating income plus depreciation. Section 4 uses that figure, and the consensus EBITDA line, in the credit ratios. Section 3 uses the same EBITDA in the valuation.
+**EBITDA.** Earnings before interest, taxes, depreciation, and amortization. It is profit before the cost of debt, taxes, and the non-cash wear on assets. On the historical income statement it is operating income plus depreciation. Section 4 uses that figure, and the consensus EBITDA line, in the credit ratios. The comparables method in section 3 uses the trading-comps sheet figure, which includes equity income and was $13,604 million for the twelve months ended 30 September 2026.
 
 **Free cash flow.** Cash the business produces after the spending required to keep it running. This report builds it from the cash-flow lines. A printed “free cash flow” mean from Capital IQ is not used as that figure.
 
@@ -42,21 +42,21 @@ One page to keep open while reading. Each term is the meaning used in this repor
 
 **WACC.** The weighted average cost of capital. The required return on the money invested in the business, blending the cost of equity and the after-tax interest rate on debt. The weights are the market value of the shares and the debt.
 
-**Unlevered free cash flow.** Cash the business produces for both lenders and shareholders. It is operating profit after tax, plus depreciation, minus capital spending, minus the increase in working capital. Interest is not subtracted here. The discount rate is the WACC.
+**Unlevered free cash flow.** Cash the business produces for both lenders and shareholders. It is operating profit after tax, plus depreciation, minus capital spending, minus the increase in working capital. Interest is not subtracted here. The discount rate is the WACC. In section 3 the 2026 cash flow is the fourth-quarter consensus only, because net debt is measured at 30 September 2026.
 
 **Terminal value.** The value, at the end of the forecast, of the cash flows after the last forecast year. This report uses the peer median of enterprise value to EBITDA times 2028 EBITDA. The forward median is the exit. A revenue multiple is on the same sheet and is not the exit.
 
 **Discounted cash flow.** A value found by estimating future unlevered free cash flows, adding the terminal value, and discounting both back to today at the WACC. Debt and cash are then subtracted or added to reach the value of the shares.
 
-**Trading comparable.** A rival’s stock-market multiple applied to Union Pacific. Both the comparables price and the cash-flow exit use enterprise value divided by EBITDA. The rivals are CSX, Canadian National, and Canadian Pacific Kansas City.
+**Trading comparable.** A rival’s stock-market multiple applied to Union Pacific. Both the comparables price and the cash-flow exit use enterprise value divided by EBITDA. The comparables price applies the peer median to the trading-comps EBITDA of $13,604 million. The rivals are CSX, Canadian National, and Canadian Pacific Kansas City.
 
-**Band.** The test in the assignment for a price estimate. It is 10% either side of the 4 December 2026 price of $301.96, or $271.76 to $332.16. The cash-flow price is outside the band. Section 5 does not use it as the target.
+**Band.** The test in the assignment for a price estimate. It is 10% either side of the 4 December 2026 price of $301.96, or $271.76 to $332.16. The cash-flow price at the peer forward multiple is outside the band. A historical average exit multiple puts that cash-flow result inside the band. Section 5 uses the comparables price as the base case.
 
 **Net debt.** Debt minus cash and short-term investments. Enterprise value minus net debt is the value of the shares.
 
 **Synergy.** Extra profit management says the combined railroad would earn after a close, from new revenue or lower cost. It is a management estimate. It is not in the standalone consensus.
 
-**Debt / EBITDA.** Total or net debt divided by EBITDA. Lenders and rating agencies use it as a measure of leverage.
+**Debt / EBITDA.** Total debt divided by EBITDA. The outline’s first credit metric. Net debt / EBITDA is the same ratio after subtracting cash. Section 4 prints both. The company’s own adjusted debt / adjusted EBITDA of 2.4 times at 30 September 2026 is a third reading from the earnings release.
 
 **EBITDA / (interest + principal).** EBITDA divided by the year’s interest and the debt principal due that year. It asks whether the year’s operating result covers the debt payments due.
 
