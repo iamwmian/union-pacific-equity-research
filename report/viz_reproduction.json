@@ -14,7 +14,8 @@
     "3_UNP_Price.png",
     "3_UNP_Valuation.png",
     "4_UNP_Risk.png",
-    "5_UNP_Recommendation.png"
+    "5_UNP_Recommendation.png",
+    "5_UNP_Exit_Map.png"
   ],
   "key_numbers": {
     "as_of": "4 December 2026",
@@ -27,6 +28,7 @@
     "monthly_range": { "low": 231.32, "high": 304.0 },
     "hold": 301.96,
     "exit_if_approved": 298.06,
+    "diesel_run_rate": 286.73,
     "note": "Equal-weight average must equal mean(comparables, cash_flow). Month-end prices = Cap IQ market value / shares (not Share Price column)."
   },
   "design_system": {
@@ -128,6 +130,22 @@
       "technique": "History line through Nov 2026; axvspan cream wash for hold window; hold/comps/exit hlines; stagger right $ callouts with leader lines + MONEY_BBOX; period labels (Do not buy / Reassess) inside axes so they never collide with wrapped meta",
       "axes_example": [0.09, 0.18, 0.67, 0.64],
       "ylim": [230, 350]
+    },
+    "5_UNP_Exit_Map": {
+      "type": "price number-line exit map",
+      "technique": "Single horizontal price axis; axvspan valuation band; markers for diesel/sell-floor/today/base/DCF; double-headed hold-zone bracket from sell floor to band high; stagger callouts + MONEY_BBOX; hollow circle + dotted leader for non-target DCF; one-line footer with scaled fontsize",
+      "axes_example": [0.08, 0.30, 0.84, 0.46],
+      "xlim": [262, 352],
+      "points": {
+        "band_low": 271.76,
+        "diesel_run_rate": 286.73,
+        "sell_floor": 298.06,
+        "today": 301.96,
+        "base_target": 316.25,
+        "band_high": 332.16,
+        "dcf_not_target": 339.69
+      },
+      "hold_zone": [298.06, 332.16]
     }
   },
   "reproduction_checklist": [

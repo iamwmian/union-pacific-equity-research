@@ -655,6 +655,10 @@ For shares already held — the recommendation does **not** add shares at $301.9
 3. A move to the top of the band ($332.16) is a reason to keep the hold — not to replace $316.25 with $339.69.
 4. Lowest computed case is now $286.73 (diesel run rate). Exit is the close-without-synergy rule or the date — not an arbitrary percent stop.
 
+![Exit map: where each rule sits on the price line](report/5_UNP_Exit_Map.png)
+
+*Source: Section 5 exit rules. Hold zone runs from the close-no-synergy floor $298.06 to band high $332.16. Diesel $286.73 is the lowest computed case, not a stop. DCF $339.69 is not the target.*
+
 ---
 
 # Sources
