@@ -32,7 +32,7 @@ One page to keep open while reading. Each term is the meaning used in this repor
 
 **Diluted shares.** The share count after including stock awards that could become shares. Earnings per share uses this count.
 
-**Consensus.** The average of the stock analysts who publish a forecast in S&P Capital IQ. It is their average, not the company’s promise, and it is Union Pacific on its own.
+**Consensus.** The average of the stock analysts who publish a forecast in S&P Capital IQ. It is their average, not the company’s promise, and it is Union Pacific on its own. The file also prints a high and a low. This report uses the mean unless a scenario says otherwise.
 
 **Enterprise value.** What it would take to buy the whole business: the value of the shares plus debt, minus cash. Section 3 applies it to peer multiples.
 
@@ -50,6 +50,8 @@ One page to keep open while reading. Each term is the meaning used in this repor
 
 **Trading comparable.** A rival’s stock-market multiple applied to Union Pacific. Both the comparables price and the cash-flow exit use enterprise value divided by EBITDA. The rivals are CSX, Canadian National, and Canadian Pacific Kansas City.
 
+**Band.** The test in the assignment for a price estimate. It is 10% either side of the 4 December 2026 price of $301.96, or $271.76 to $332.16. The cash-flow price is outside the band. Section 5 does not use it as the target.
+
 **Net debt.** Debt minus cash and short-term investments. Enterprise value minus net debt is the value of the shares.
 
 **Synergy.** Extra profit management says the combined railroad would earn after a close, from new revenue or lower cost. It is a management estimate. It is not in the standalone consensus.
@@ -62,4 +64,4 @@ One page to keep open while reading. Each term is the meaning used in this repor
 
 **Surface Transportation Board.** The federal board that must approve the Norfolk Southern acquisition before it can close.
 
-**Precedent transaction.** The price paid in an earlier deal, expressed as a multiple. The only railroad deal in the file that values this situation is Union Pacific’s own agreement to buy Norfolk Southern. That multiple is what Union Pacific offered for Norfolk Southern. It is not a multiple for Union Pacific’s own shares.
+**Precedent transaction.** The price paid in an earlier deal, expressed as a multiple. The only railroad deal in the file that values this situation is Union Pacific’s own agreement to buy Norfolk Southern. At announcement that multiple was 13.68 times EBITDA. The current mark in the same file is 16.69 times EBITDA. Neither figure is a multiple for Union Pacific’s own shares.

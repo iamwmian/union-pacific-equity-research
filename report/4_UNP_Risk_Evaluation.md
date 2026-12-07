@@ -20,16 +20,18 @@ The ratio in this section is net debt divided by EBITDA. At 30 September 2026 to
 
 The standalone forecast is section 2. Interest plus contractual principal is $2,777 million, $2,521 million, and $2,468 million in 2026, 2027, and 2028. The 2026 principal of $1,521 million is the 31 December 2025 schedule. Part of it had been paid by 30 September 2026, so the 2026 coverage ratios are the conservative reading [1] [11].
 
-| | 2026E | 2028E |
-|---|---:|---:|
-| EBITDA | 13,683 | 15,739 |
-| Net debt | 26,657 | 20,565 |
-| Interest | 1,256 | 1,229 |
-| Contractual principal | 1,521 | 1,239 |
-| Capital spending | 3,486 | 3,777 |
-| Net debt / EBITDA | 1.95× | 1.31× |
-| EBITDA / (interest + principal) | 4.93× | 6.38× |
-| (EBITDA − capital spending) / (interest + principal) | 3.67× | 4.85× |
+| | 2026E | 2028E | What the row says |
+|---|---:|---:|---|
+| EBITDA | 13,683 | 15,739 | Profit before interest, tax, and the wear on the tracks |
+| Net debt | 26,657 | 20,565 | Debt left after subtracting cash |
+| Interest | 1,256 | 1,229 | The year’s cost of borrowing |
+| Contractual principal | 1,521 | 1,239 | Debt that comes due that year |
+| Capital spending | 3,486 | 3,777 | Cash spent to keep the track fit |
+| Net debt / EBITDA | 1.95× | 1.31× | Dollars of debt per dollar of that profit. A lower multiple is safer |
+| EBITDA / (interest + principal) | 4.93× | 6.38× | How many times profit covers the year’s debt bill |
+| (EBITDA − capital spending) / (interest + principal) | 3.67× | 4.85× | The same test after the cash spent on the track |
+
+**In short.** On its own, the railroad owes less than two years of that profit, and the profit covers the year’s debt bill more than three times after track spending. The 2028 column is safer on both tests.
 
 On the standalone path the railroad covers interest and principal several times over, including after capital spending. S&P rates the company A−, outlook stable [6]. That rating is on this capital structure, not on the merger.
 
@@ -58,6 +60,8 @@ Capital spending is the sum of the consensus means, $3,777 million plus $2,244 m
 | Net debt / EBITDA | 2.37× |
 | EBITDA / (interest + principal) | 5.57× |
 | (EBITDA − capital spending) / (interest + principal) | 4.08× |
+
+**In short.** The purchase adds Norfolk Southern’s profit and a much larger debt. Profit still covers the debt bill more than four times. On this method the share is worth $291.80, because the cash and the new shares cost more than the added profit is worth at the peer multiple.
 
 Day-one leverage is higher than the 2028 ratio, because the 2028 figure gives the company a year of consensus debt paydown after the close. At 30 September 2026 prices, net debt would be Union Pacific’s $28,026 million, plus Norfolk Southern’s $15,549 million, plus the $20,142 million, or $63,717 million [14] [17] [9]. Combined last-twelve-months EBITDA is Union Pacific’s $13,281 million plus Norfolk Southern’s $5,792 million [15] [17]. The Norfolk Southern figure is the quarterly EBITDA for the fourth quarter of 2025 through the third quarter of 2026: $1,280 million, $1,319 million, $1,581 million, and $1,612 million. The sum is $19,073 million. Net debt / EBITDA on that day-one balance is 3.34 times, against 2.11 times for Union Pacific alone.
 
@@ -93,6 +97,8 @@ EBITDA falls from $13,683 million to $13,182 million.
 | EBITDA / (interest + principal) | 4.75× |
 | (EBITDA − capital spending) / (interest + principal) | 3.49× |
 
+**In short.** Putting the extra $501 million fuel bill from 2023 back into 2026 leaves the debt covered several times. If that bill became the new normal, the peer price would be $294.24.
+
 The credit ratios move by a tenth or two. A fuel bill the size of the last cycle does not change the conclusion that interest and principal are covered several times, including after capital spending.
 
 The share price depends on whether the $501 million is one year or a new run rate. One unrecovered year reduces operating income by $501 million. After the 2026 consensus tax rate of 23.11%, the cash-flow hit is $385 million, or $0.65 a share. The section 3 exit, which capitalizes 2028 EBITDA, does not change. If the lower EBITDA is treated as the new run rate and the section 3 multiple is applied to last-twelve-months EBITDA of $13,281 million minus $501 million:
@@ -117,6 +123,8 @@ The debt paydown in section 2 is the earnings path. If EBITDA does not rise, thi
 | EBITDA / (interest + principal) | 5.48× |
 | (EBITDA − capital spending) / (interest + principal) | 3.97× |
 
+**In short.** If profit stays at the 2026 level, the cash-flow price falls from $348.81 to $302.12, in line with today’s price. The debt bill is still covered several times.
+
 Coverage is lower than the standalone 2028 case and still several times interest and principal. The ratio that does not improve is net debt / EBITDA. It stays at the 2026 level of 1.95 times instead of falling to 1.31 times, because the debt paydown was the earnings.
 
 The share price uses the section 3 cash-flow model with one input changed. The three unlevered cash flows, the 7.063% discount rate, the net debt of $28,026 million, and the forward multiple of 15.54991 stay. EBITDA in the exit falls from $15,739.18 million to the 2026 consensus of $13,682.82 million [12] [13].
@@ -130,6 +138,8 @@ The consensus file’s 2028 EBITDA estimates run from $15,093 million to $16,409
 ![Union Pacific credit ratios and the share-price range](4_UNP_Risk.png)
 
 The table is the standalone case, then the three scenarios. Standalone 2026 is the comparables price of $307.62. Standalone 2028 is the cash-flow price of $348.81, the only result outside the band. Scenario 1 is the transaction: a close at $291.80, or a block at $303.41. Scenario 2 is the diesel run rate, $294.24. Scenario 3 holds EBITDA at the 2026 level and brings the cash-flow price to $302.12. The close is the only case in which net debt / EBITDA leaves the neighborhood of 2 times: 3.34 times on the day the cash is raised, and 2.37 times in 2028. Coverage stays above 3 times in every case that has the full ratio.
+
+**In short.** The ratios ask whether the railroad can pay. The prices ask what one share is worth if that case arrives. Coverage stays above 3 times in every full case. The price far above today’s is the one that needs EBITDA to reach about $15.7 billion.
 
 ## The three critical risks
 

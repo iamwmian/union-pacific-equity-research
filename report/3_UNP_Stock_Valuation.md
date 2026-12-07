@@ -37,6 +37,8 @@ Section 2 has the income statement and balance sheet for 2023, 2024, and 2025, a
 
 The line is the month-end price from 31 December 2025 through 30 November 2026 [8]. Each point is that row’s market value divided by that row’s shares. The low is $231.32 on 31 December 2025. The high is $304.00 on 30 October 2026. The June close is $272.00 and the September close is $272.13. From 30 June 2026, every close in the file is inside the band of $271.76 to $332.16. The dashed line is the 4 December price, $301.96. The blue line is the comparables price, $307.62. The green line is the equal-weight average of the two methods, $328.22. The cash-flow price, $348.81, is above the band. The file is monthly.
 
+**In short.** The stock went from $231.32 at the end of 2025 to $301.96. That price already sits beside the peer value of $307.62. The line is the path the shares took.
+
 At the $301.96 price, the trading-comps sheet prints Union Pacific’s own last-twelve-months enterprise value at 15.27 times EBITDA and 7.88 times revenue. Trailing price to earnings on that sheet is 23.55 times [13]. Those are the company’s own multiples. Section 3.3 applies the peer median.
 
 ### 3.1.2 Consensus estimates
@@ -87,6 +89,8 @@ The weights are market value. Equity is $179,439.86 million [8]. Debt is $31,112
 | Debt | 31,112 | 14.776% | 3.153% | 0.466% |
 | WACC | 210,551.86 | 100% | | 7.063% |
 
+**In short.** Shareholders fund about 85% of the business and require 7.741%. Lenders fund the rest at 3.153% after tax. The blend, 7.063%, is the hurdle that turns future cash into a price today.
+
 The valuation date is 4 December 2026. Each cash flow is placed at the fiscal year-end and discounted from that date. Year-end 2026 is 27 days away, year-end 2027 is 392 days away, and year-end 2028 is 758 days away. The year 2028 has a leap day. Dividing by 365.25 puts the cash flows 0.074, 1.073, and 2.075 years out. The discount factor is 1 / (1.07063) raised to that power.
 
 | | 2026 | 2027 | 2028 |
@@ -114,6 +118,8 @@ That is 18.0% above $301.96. It is outside the band. The same cash flows and the
 | 7.063% | $356.27 | +18.0% | Outside |
 | 8.063% | $348.92 | +15.6% | Outside |
 
+**In short.** A hurdle of 6.063% and a hurdle of 8.063% both leave the cash-flow price more than 10% above $301.96.
+
 The valuation uses 7.063%. The other two rows are the same trailing EBITDA exit at a different rate. Section 3.5 keeps these cash flows and this rate. The cash-flow estimate is the forward EBITDA exit, $348.81.
 
 ## 3.3 Method 2 — Trading comparables
@@ -130,6 +136,8 @@ The peers are the three publicly traded Class I railroads that are not part of t
 | Canadian National | 13.85 | 14.80 | 7.09 | 23.07 |
 | Canadian Pacific Kansas City | 16.99 | 17.66 | 8.81 | 31.59 |
 | Median | 15.87 | 15.55 | 7.48 | 27.44 |
+
+**In short.** Three railroads, and the middle one sets the multiple. On earnings already reported, that middle value is 15.87 times profit.
 
 The median is the middle company, CSX, on each of these columns. The mean is not used. One high multiple and one low multiple would both move a mean. Union Pacific’s own last-twelve-months multiple on the same sheet is 15.27.
 
@@ -169,6 +177,8 @@ Neither price includes Norfolk Southern. A close would add Norfolk Southern’s 
 | Price / earnings check | $351.78 | +16.5% | Outside, not adopted |
 | Discounted cash flow, forward EV / revenue | $321.20 | +6.4% | Inside, not used |
 | Equal-weight average of $307.62 and $348.81 | $328.22 | +8.7% | Inside |
+
+**In short.** A price inside the band is within 10% of today’s $301.96. The peer method is inside, at $307.62. The cash-flow method is outside, at $348.81. Section 5 holds on the peer price.
 
 The cash-flow price is outside, so the cash flows, the discount rate, and the exit multiple were checked against the files.
 
@@ -228,6 +238,8 @@ The blue bar applies each Class I peer’s trailing enterprise-value multiple to
 The cash-flow result is the forward peer median of enterprise value to EBITDA, 15.55 times 2028 EBITDA, discounted at 7.063%. That price is $348.81, above the band. The equal-weight average of $307.62 and $348.81 is $328.22, inside the band. The revenue exit of $321.20 is calculated in section 3.5 and is not used. The merger is not a bar, because neither price includes Norfolk Southern.
 
 The comparables price, $307.62, values the railroad on earnings already reported. The cash-flow price, $348.81, capitalizes 2028 EBITDA at the peers’ forward multiple and discounts that value for about two years. Their average, $328.22, is the equal-weight result inside the band. The buy, the holding period, and the exit are section 5.
+
+**In short.** The shaded band is the same 10% test. The peer price sits inside it. The cash-flow price is the mark above it.
 
 ## Sources
 

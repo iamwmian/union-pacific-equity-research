@@ -94,6 +94,8 @@ The public Class I railroads used later, when this report compares stock-market 
 | BNSF | Western United States, parallel to Union Pacific | Main operating competitor; no public stock |
 | Norfolk Southern | Eastern United States | Agreed acquisition; left out of the peer multiple |
 
+**In short.** BNSF is the railroad Union Pacific races for the freight, and BNSF has no stock. The later share-price comparison uses CSX and the two Canadian railroads. Norfolk Southern is the company under agreement, so its stock stays out of that comparison.
+
 Sources for this section: [1], [4].
 
 ## Critical inputs, and how they drive costs
@@ -111,6 +113,8 @@ In 2025 those expenses rose $127 million, or 1%, from 2024. The company attribut
 | Equipment and other rents | 947 | 920 | 912 | 6% |
 | Other | 1,447 | 1,326 | 1,374 | 9% |
 | Total | 15,037 | 14,537 | 14,664 | 100% |
+
+**In short.** Pay is about a third of the cost of running the trains. Fuel is the line that moves with the diesel price, and customers repay it as much as two months later.
 
 **Labor.** Compensation and benefits are wages, payroll taxes, health and welfare, pension, and incentive pay. The line was $4,897 million in 2025, about one-third of operating expenses, and it was flat with 2024. Wage inflation, more volume, higher incentive pay, and extra crews required by labor agreements pushed the cost up. A 3% smaller workforce pushed it down. The average number of employees fell from 31,490 in 2023 to 29,287 in 2025. Active train, engine, and yard forces fell 3% in 2025 while carloads rose 1%, which the company tied to a more fluid network. Workforce productivity rose from 1,000 car-miles per employee in 2023 to 1,132 in 2025. The median pay of employees other than the chief executive was $107,889 in 2025.
 
@@ -139,6 +143,8 @@ Eric J. Gehringer, 47 in the Capital IQ people summary, has been executive vice 
 The leadership page in the Form 10-K separates the people who oversee the company from the people who run it.
 
 ![Board of directors and senior management, Union Pacific Form 10-K](1_UNP_Leadership.png)
+
+**In short.** The picture splits the people who oversee the company from the people who run it. The chief executive is the one director who does both. The chairman is a different person.
 
 Twelve directors sit on the board. Vena is the only one who is also an executive. Michael R. McCarthy is chairman of both the parent and the railroad, and he is not the chief executive. He is also chairman of McCarthy Group, LLC and of Bridges Trust Company. The other ten directors come from outside the railroad. Their last operating roles include chief executive of Kroger, general counsel of Amcor, a senior officer at United Parcel Service, chief executive of Citi Ventures, a strategic advisor at SICPA, chief executive of Weyerhaeuser, deputy secretary of Homeland Security, chief executive of C.H. Robinson, chief executive of CF Industries, and chairman of Siebert Williams Shank. Several of those businesses ship freight, or compete with the railroad for it. Jane H. Lute chairs the audit committee. Doyle R. Simons chairs compensation and talent. Sheri H. Edison chairs governance. Deborah C. Hopkins chairs finance.
 

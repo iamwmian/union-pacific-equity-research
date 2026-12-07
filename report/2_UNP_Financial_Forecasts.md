@@ -50,6 +50,8 @@ History is the Capital IQ income statement [7]. Operating income on that stateme
 | Diluted earnings per share | $10.45 | $11.09 | $11.98 | $13.17 | $14.39 | $15.70 |
 | Average diluted shares, millions | 610.2 | 608.6 | 595.9 | 594.0 | 594.0 | 590.3 |
 
+**In short.** The years through 2025 are results. The years marked E are the analysts’ average forecast for Union Pacific on its own. Those forecasts have profit rising through 2028.
+
 The 2026–2028 net-income and per-share lines are normalized consensus means. The 2023–2025 lines are as reported. Capital IQ’s own “normalized” net income inside the historical file is a different calculation and is not used.
 
 Consensus EBITDA is not the sum of consensus operating income and consensus depreciation. The sums are $13,580 million, $14,683 million, and $15,672 million. The consensus EBITDA means are $103 million, $76 million, and $67 million higher. Both sets are printed. Neither is forced to equal the other (A7).
@@ -96,6 +98,8 @@ The balancing item is the cumulative difference between two net-debt paths, star
 | Net debt implied by earnings, depreciation, capital spending, and dividends | 27,748 | 23,528 | 18,899 |
 | Consensus net debt | 26,657 | 23,546 | 20,565 |
 | Balancing item, consensus minus implied | (1,091) | 18 | 1,666 |
+
+**In short.** This row is the gap between the analysts’ debt balance and the debt the earnings lines would leave. Leaving the gap on its own line is what makes the forecast balance sheet add up.
 
 In 2026 the consensus expects $1,091 million more net-debt reduction than those earnings lines produce. By 2028 the consensus net-debt balance is $1,666 million higher than that earnings path. The report does not relabel either gap as a buyback.
 

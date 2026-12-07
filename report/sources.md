@@ -4,7 +4,7 @@ Every section of this report cites this list. A number in the text, such as [1],
 
 Licensed Capital IQ files stay in `UNP/` and `NSC/` and are not part of the public repository. This page names them. It does not contain the files.
 
-## Cited in section 1
+## Sources
 
 [1] Union Pacific Corporation, Form 10-K for the year ended 31 December 2025, filed 6 February 2026. Business description, freight revenue by commodity, carloads, revenue per car, operating expenses, operating statistics, route miles, locomotives, fuel price, fuel surcharge, capital-program language, officers, and the median employee figure of $107,889. Local file: `UNP/unp_10k_fy2025.pdf`.
 
@@ -20,7 +20,7 @@ Licensed Capital IQ files stay in `UNP/` and `NSC/` and are not part of the publ
 
 [7] S&P Capital IQ, Union Pacific annual financials. Income statement and cash flow for fiscal years 2021 through 2025, including diluted earnings per share, dividends, cash capital expenditure, and share repurchases. Local files: `UNP/Union Pacific Corporation_UNP(NYSE)_Annual/Income Statement.csv` and `Cash Flow.csv`.
 
-[8] S&P Capital IQ, Union Pacific stock chart, monthly through 4 December 2026. Closing price $301.96 and 594,250,416 shares. Local file: `UNP/Union Pacific Corporation_UNP(NYSE)_Stock Chart/Union Pacific Corporation_UNP(NYSE)_Stock Chart.csv`.
+[8] S&P Capital IQ, Union Pacific stock chart, monthly through 4 December 2026. Closing price $301.96, 594,250,416 shares, and a dividend yield of 1.88%. The dollar price on each row is that row’s market value divided by that row’s shares. Local file: `UNP/Union Pacific Corporation_UNP(NYSE)_Stock Chart/Union Pacific Corporation_UNP(NYSE)_Stock Chart.csv`.
 
 [9] S&P Capital IQ, deal profile, Union Pacific Corporation to acquire Norfolk Southern Corporation, downloaded 2 December 2026. Agreement date, consideration of one share plus $88.82, cash consideration of $20,142 million, shareholder approval, the 26 January 2026 rejection of the first Surface Transportation Board application, the revised filing, and the expected close in the third or fourth quarter of 2027. Local file: `NSC/Union Pacific Corporation to acquire Norfolk Southern Corporation_Deal Profile/unp_nsc_deal_profile.pdf`, with the cash consideration in `Deal Profile.csv` in the same folder. That file’s announcement marks are a deal value of $318.06 a share and an enterprise value of 13.68 times EBITDA. Its current marks are $391.49 a share and 16.69 times EBITDA.
 
@@ -30,7 +30,7 @@ Licensed Capital IQ files stay in `UNP/` and `NSC/` and are not part of the publ
 
 [12] S&P Capital IQ Estimates, Union Pacific consensus means for fiscal 2026, 2027, and 2028, downloaded 4 December 2026. Local file: `UNP/Union Pacific Corporation_UNP(NYSE)_Annual/Consensus.csv`. This is the source for forecast revenue, EBITDA, operating income, depreciation, interest expense, the tax rate, normalized net income, normalized earnings per share, average diluted shares, the dividend, capital spending, and net debt. The file has no line for the change in net working capital. Operating income in this file is $11,020.69 million, $12,033.63 million, and $12,935.01 million. The same file prints a high and a low beside each mean. Section 4 uses the 2028 EBITDA low of $15,093 million and the high of $16,409 million. That mean rests on 13 of 14 estimates.
 
-## On file for later sections
+## Added after section 1
 
 These documents are in the project. Section 1 does not cite every one of them. Later sections use the next numbers and do not renumber the list above.
 
