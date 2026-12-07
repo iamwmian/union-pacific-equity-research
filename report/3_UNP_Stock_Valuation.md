@@ -227,7 +227,7 @@ The blue bar applies each Class I peer’s trailing enterprise-value multiple to
 
 The cash-flow result is the forward peer median of enterprise value to EBITDA, 15.55 times 2028 EBITDA, discounted at 7.063%. That price is $348.81, above the band. The equal-weight average of $307.62 and $348.81 is $328.22, inside the band. The revenue exit of $321.20 is calculated in section 3.5 and is not used. The merger is not a bar, because neither price includes Norfolk Southern.
 
-The comparables price, $307.62, values the railroad on earnings already reported. The cash-flow price, $348.81, capitalizes 2028 EBITDA at the peers’ forward multiple and discounts that value for about two years. Their average, $328.22, is the figure inside the band.
+The comparables price, $307.62, values the railroad on earnings already reported. The cash-flow price, $348.81, capitalizes 2028 EBITDA at the peers’ forward multiple and discounts that value for about two years. Their average, $328.22, is the equal-weight result inside the band. The buy, the holding period, and the exit are section 5.
 
 ## Sources
 

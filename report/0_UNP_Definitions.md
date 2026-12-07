@@ -26,7 +26,7 @@ One page to keep open while reading. Each term is the meaning used in this repor
 
 **Capital spending.** Cash spent to replace and expand track, equipment, and facilities. In the cash-flow statement this line was $3,791 million in 2025. The company also described its 2025 capital program as about $3.5 billion. Those two figures are not the same measurement.
 
-**EBITDA.** Earnings before interest, taxes, depreciation, and amortization. It is profit before the cost of debt, taxes, and the non-cash wear on assets. Section 3 shows the arithmetic for Union Pacific.
+**EBITDA.** Earnings before interest, taxes, depreciation, and amortization. It is profit before the cost of debt, taxes, and the non-cash wear on assets. On the historical income statement it is operating income plus depreciation. Section 4 uses that figure, and the consensus EBITDA line, in the credit ratios. Section 3 uses the same EBITDA in the valuation.
 
 **Free cash flow.** Cash the business produces after the spending required to keep it running. This report builds it from the cash-flow lines. A printed “free cash flow” mean from Capital IQ is not used as that figure.
 
